@@ -1,0 +1,16 @@
+[
+  { "name": "HTML", "src": "/icons/html.png" },
+  { "name": "CSS", "src": "/icons/css.png" },
+  { "name": "JavaScript", "src": "/icons/js.png" },
+  { "name": "Bootstrap", "src": "/icons/bootstrap.svg" },
+  { "name": "Git", "src": "/icons/git.png" },
+  { "name": "React", "src": "/icons/react.png" },
+  { "name": "Redux", "src": "/icons/redux.svg" },
+  { "name": "TailwindCSS", "src": "/icons/tailwind.png" },
+  { "name": "Node.js", "src": "/icons/node.png" },
+  { "name": "Express.js", "src": "/icons/express-js.png" },
+  { "name": "MongoDB", "src": "/icons/mongodb.svg" },
+  { "name": "PostgreSQL", "src": "/icons/pg.png" },
+  { "name": "TypeScript", "src": "/icons/ts.png" },
+  { "name": "Next.js", "src": "/icons/next-js.svg" }
+]

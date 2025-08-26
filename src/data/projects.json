@@ -1,0 +1,65 @@
+[
+  {
+    "title": "Past Paper",
+    "description": "A web app that provide PYQ of university",
+    "image": "/projects/past-paper.png",
+    "repoUrl": "https://github.com/afrit-bagani/Past-Paper",
+    "liveUrl": "https://pastpaper-8ite.onrender.com/",
+    "datePublished": "2025-03-10",
+    "technology": ["React", "Node.js", "Express.js", "MongoDB"]
+  },
+  {
+    "title": "Hulu frontend",
+    "description": "A web app that streams millions of content",
+    "image": "/projects/hulu.png",
+    "repoUrl": "https://github.com/afrit-bagani/hulu",
+    "liveUrl": "https://afrit-hulu-frontend.netlify.app/",
+    "datePublished": "2024-08-10",
+    "technology": ["React"]
+  },
+  {
+    "title": "Currency Converter",
+    "description": "A web app that convert currency to another",
+    "image": "/projects/currency-converter.png",
+    "repoUrl": "https://github.com/afrit-bagani/currency-converter",
+    "liveUrl": "https://afrit-currency-converter-js.netlify.app/",
+    "datePublished": "2024-08-10",
+    "technology": ["React"]
+  },
+  {
+    "title": "Stone Paper scissor",
+    "description": "Play stone paper scissor game",
+    "image": "/projects/stone-paper-scissor.png",
+    "repoUrl": "https://github.com/afrit-bagani/stone-paper-scissor-js",
+    "liveUrl": "https://afrit-stone-paper-scissor-js.netlify.app/",
+    "datePublished": "2024-08-10",
+    "technology": ["React"]
+  },
+  {
+    "title": "Tic Tac Toe",
+    "description": "Play tic tac toe game",
+    "image": "/projects/tic-tac-toe.png",
+    "repoUrl": "https://github.com/afrit-bagani/tic-tac-toe-react",
+    "liveUrl": "https://afrit-tic-tac-toe-react.netlify.app/",
+    "datePublished": "2024-08-10",
+    "technology": ["React"]
+  },
+  {
+    "title": "Calculator",
+    "description": "A calculator web app",
+    "image": "/projects/calculator.png",
+    "repoUrl": "https://github.com/afrit-bagani/calculator-react",
+    "liveUrl": "https://calculator1-react.netlify.app/",
+    "datePublished": "2024-08-10",
+    "technology": ["React"]
+  },
+  {
+    "title": "Todo App",
+    "description": "Write your daily todo here",
+    "image": "/projects/todo-app.png",
+    "repoUrl": "https://github.com/afrit-bagani/todo-react",
+    "liveUrl": "https://afrit-todo-app-react.netlify.app",
+    "datePublished": "2024-08-10",
+    "technology": ["React"]
+  }
+]
